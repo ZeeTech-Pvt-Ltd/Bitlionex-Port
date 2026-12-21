@@ -1,5 +1,5 @@
 import { schemasFor } from '@/data/seo.js'
-import { FAQ_ITEMS, GET_STARTED } from '@/data/content.js'
+import { FAQ_ITEMS, GET_STARTED, HOME_FAQ_LIMIT } from '@/data/content.js'
 
 /**
  * Emits a route's structured data straight into the prerendered HTML.
@@ -14,7 +14,12 @@ import { FAQ_ITEMS, GET_STARTED } from '@/data/content.js'
  * markup can never describe a question that is not on the page.
  */
 export default function JsonLd({ route }) {
-  const faqItems = route === 'home' || route === 'faq' ? FAQ_ITEMS : []
+  const faqItems =
+    route === 'faq'
+      ? FAQ_ITEMS
+      : route === 'home'
+        ? FAQ_ITEMS.slice(0, HOME_FAQ_LIMIT)
+        : []
   // The HowTo markup describes the sign-up steps, which are the only steps a
   // reader can follow themselves. The four signal stages are an explanation,
   // not a procedure, so they do not belong in HowTo markup.

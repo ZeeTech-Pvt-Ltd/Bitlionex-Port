@@ -1,6 +1,6 @@
 import { pageMetadata } from '@/lib/metadata.js'
 import JsonLd from '@/components/JsonLd.jsx'
-import { FAQ, FAQ_ITEMS } from '@/data/content.js'
+import { FAQ, FAQ_ITEMS, HOME_FAQ_LIMIT } from '@/data/content.js'
 
 import Hero from '@/components/Hero.jsx'
 import WhatIs from '@/components/WhatIs.jsx'
@@ -16,6 +16,7 @@ import Audience from '@/components/Audience.jsx'
 import Security from '@/components/Security.jsx'
 import Faq from '@/components/Faq.jsx'
 import SectionHead from '@/components/SectionHead.jsx'
+import Reveal from '@/components/Reveal.jsx'
 import Register from '@/components/Register.jsx'
 import FinalCta from '@/components/FinalCta.jsx'
 
@@ -29,8 +30,15 @@ function FaqSection() {
       <div className="wrap">
         <SectionHead title={FAQ.h2} center />
         <div className="wrap--narrow" style={{ margin: '0 auto' }}>
-          <Faq items={FAQ_ITEMS} idPrefix="faqhome" />
+          <Faq items={FAQ_ITEMS} limit={HOME_FAQ_LIMIT} idPrefix="faqhome" />
         </div>
+        <Reveal>
+          <div className="section-cta">
+            <a className="btn btn--primary" href={FAQ.ctaHref}>
+              {FAQ.cta}
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   )

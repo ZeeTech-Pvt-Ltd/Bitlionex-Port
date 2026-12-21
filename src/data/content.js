@@ -339,12 +339,18 @@ export const SECURITY = {
 
 export const FAQ = {
   h2: 'FAQs',
+  cta: 'View All FAQs',
+  ctaHref: '/faq',
 }
 
 // One helper so `a` (rendered) and `plain` (the schema-safe string) cannot
 // drift apart. FAQ questions are exempt from the Title Case rule because they
 // are content rendered in a heading tag, not section titles.
 const faq = (q, a) => ({ q, a, plain: a })
+
+// How many questions the homepage teaser shows. The rest live on /faq, and the
+// homepage FAQPage structured data covers only the questions it renders.
+export const HOME_FAQ_LIMIT = 5
 
 export const FAQ_ITEMS = [
   faq(
