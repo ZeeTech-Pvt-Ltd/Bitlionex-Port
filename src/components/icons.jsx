@@ -195,3 +195,43 @@ export const MapPin = ({ size = 18, className }) => (
     <circle cx="12" cy="10" r="3" />
   </svg>
 )
+
+/* -------------------------------------------------------------------------
+   Market icons - one per market in the Markets section
+   ------------------------------------------------------------------------- */
+
+/** A coin with a B mark - crypto. */
+export const Coin = ({ size = 18, className }) => (
+  <svg {...base(size, className)}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M9.8 16V8h3a2 2 0 0 1 0 4h-3" />
+    <path d="M12.8 12a2 2 0 0 1 0 4h-3" />
+  </svg>
+)
+
+/** Two arrows pointing opposite ways - currency pairs. */
+export const Exchange = ({ size = 18, className }) => (
+  <svg {...base(size, className)}>
+    <path d="M4 8.5h15" />
+    <path d="m16 5.5 3 3-3 3" />
+    <path d="M20 15.5H5" />
+    <path d="m8 12.5-3 3 3 3" />
+  </svg>
+)
+
+/** Rising bars - the stock market. */
+export const Bars = ({ size = 18, className }) => (
+  <svg {...base(size, className)}>
+    <path d="M5.5 20v-6" />
+    <path d="M12 20V9" />
+    <path d="M18.5 20V4" />
+  </svg>
+)
+
+/** Stacked ingots - commodities. */
+export const Ingot = ({ size = 18, className }) => (
+  <svg {...base(size, className)}>
+    <path d="M8 6.5h8l1.3 4H6.7L8 6.5Z" />
+    <path d="M5.5 13h13l1.5 5H4l1.5-5Z" />
+  </svg>
+)
