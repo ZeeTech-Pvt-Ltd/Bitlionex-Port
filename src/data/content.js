@@ -330,6 +330,7 @@ export const SECURITY = {
   riskNotice:
     'Trading involves a high level of risk, and you could lose some or all of your money. Bitlionex Port signals are guidance only and cannot guarantee profits. Past performance does not predict future results.',
   cta: 'Create a Secure Account',
+  ctaHref: 'https://vectorai360.com/',
 }
 
 /* -------------------------------------------------------------------------

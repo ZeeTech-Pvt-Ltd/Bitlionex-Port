@@ -44,7 +44,12 @@ export default function Security() {
 
         <Reveal>
           <div className="section-cta">
-            <a className="btn btn--on-deep" href="#register" data-scroll="#register">
+            <a
+              className="btn btn--on-deep"
+              href={SECURITY.ctaHref}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {SECURITY.cta}
             </a>
           </div>
