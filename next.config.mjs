@@ -18,6 +18,15 @@ const nextConfig = {
   trailingSlash: false,
   images: { unoptimized: true },
   reactStrictMode: true,
+  // Inline the stylesheet in the prerendered HTML. The external CSS link was
+  // the one render-blocking request PageSpeed found (8.9 KiB, ~130 ms), and
+  // this site is a static export that Vercel serves from the edge - the HTML
+  // response is cached, so the styles cost no extra round trip. CSP already
+  // allows 'unsafe-inline' for style-src. Production builds only; dev still
+  // uses a linked stylesheet.
+  experimental: {
+    inlineCss: true,
+  },
 }
 
 export default nextConfig

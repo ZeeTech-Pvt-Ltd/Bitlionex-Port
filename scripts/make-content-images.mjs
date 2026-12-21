@@ -27,8 +27,11 @@ const OUT = path.join(ROOT, 'public')
 // browser is left to pick. Producing an upscaled 1560 would add bytes and no
 // detail.
 const IMAGES = [
-  ['img2.png', 'portfolio-app', [400, 800]],
-  ['img3.png', 'market-app', [400, 800]],
+  // 560 and 660 fill the gap between 400 and 800: a 520px desktop column
+  // at 1x needs 560, and a 372px phone at 1.75x needs 660. Without them the
+  // browser fell back to 800 for both, which PageSpeed flagged as oversized.
+  ['img2.png', 'portfolio-app', [400, 560, 660, 800]],
+  ['img3.png', 'market-app', [400, 560, 660, 800]],
   ['about 1.png', 'about-1', [400, 800]],
   ['about2.png', 'about-2', [400, 800]],
   ['about 3.png', 'about-3', [400, 800]],

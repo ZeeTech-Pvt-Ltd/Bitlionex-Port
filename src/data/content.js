@@ -48,7 +48,8 @@ export const WHAT_IS = {
   ],
   image: {
     src: '/market-app.webp',
-    srcSet: '/market-app-400.webp 400w, /market-app-800.webp 800w, /market-app.webp 1000w',
+    srcSet:
+      '/market-app-400.webp 400w, /market-app-560.webp 560w, /market-app-660.webp 660w, /market-app-800.webp 800w, /market-app.webp 1000w',
     alt: 'An illustration of a market app on a phone, with cards representing a currency pair and a market index.',
   },
 }
@@ -273,7 +274,7 @@ export const LEARN = {
   image: {
     src: '/portfolio-app.webp',
     srcSet:
-      '/portfolio-app-400.webp 400w, /portfolio-app-800.webp 800w, /portfolio-app.webp 1000w',
+      '/portfolio-app-400.webp 400w, /portfolio-app-560.webp 560w, /portfolio-app-660.webp 660w, /portfolio-app-800.webp 800w, /portfolio-app.webp 1000w',
     alt: 'An illustration of a phone showing a portfolio app, with cards representing markets and holdings.',
   },
 }
