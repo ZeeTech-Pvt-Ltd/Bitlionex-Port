@@ -6,7 +6,7 @@ import { FINAL_CTA } from '../data/content.js'
  *
  * Short on purpose. Everything above it has already made the argument, so
  * this only has to repeat the offer and get out of the way. One button, the
- * one the content document names, pointing at the form above it.
+ * one the content document names, opening the partner site in a new tab.
  */
 export default function FinalCta() {
   return (
@@ -18,7 +18,12 @@ export default function FinalCta() {
           <h2>{FINAL_CTA.h2}</h2>
           <p>{FINAL_CTA.body}</p>
           <div className="cta__actions">
-            <a className="btn btn--on-deep" href="#register" data-scroll="#register">
+            <a
+              className="btn btn--on-deep"
+              href={FINAL_CTA.ctaHref}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {FINAL_CTA.cta}
             </a>
           </div>

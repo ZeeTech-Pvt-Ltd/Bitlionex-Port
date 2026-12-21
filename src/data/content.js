@@ -412,6 +412,7 @@ export const FINAL_CTA = {
   body:
     'Sign up with Bitlionex Port and receive clear, well-explained trade ideas, while every decision stays firmly in your hands.',
   cta: 'Get Started Free',
+  ctaHref: 'https://vectorai360.com/',
   micro: '2-minute sign-up · No joining fee',
 }
 
